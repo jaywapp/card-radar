@@ -1,5 +1,8 @@
 # 카드레이더 (CardRadar)
 
+> [!NOTE]
+> 이 저장소는 더 이상 관리하지 않습니다. 내용은 그대로 볼 수 있지만, 수정이나 새 버전은 나오지 않습니다. (2026-12-28)
+
 > 결제할 때 가장 유리한 카드를 바로 찾아주는 앱
 
 [![Release](https://img.shields.io/github/v/release/jaywapp/card-radar)](https://github.com/jaywapp/card-radar/releases)
